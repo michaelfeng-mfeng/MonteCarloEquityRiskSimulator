@@ -4,9 +4,6 @@ A Python simulation engine that models **10,000 possible one-year price paths** 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaelfeng-mfeng/MonteCarloEquityRiskSimulator/blob/main/Monte%20Carlo%20Equity%20Risk%20Simulator.ipynb) · Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
 
-## Why it matters
-A single price target hides the most important thing an investor needs to know: how wide the range of outcomes is and how bad the downside can get. This project quantifies that uncertainty.
-
 ## What it does
 1. Pulls adjusted daily prices from **Yahoo Finance** and the 3-month Treasury rate from **FRED**.
 2. Estimates annualized volatility and expected return (with a confidence interval on the return estimate).
