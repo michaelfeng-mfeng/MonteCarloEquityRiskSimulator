@@ -1,8 +1,8 @@
-# Monte Carlo Equity Valuation & Risk Simulator
+# Monte Carlo Equity Risk Simulator
 
 A Python simulation engine that models **10,000 possible one-year price paths** for a stock and turns them into a probability distribution of outcomes, instead of relying on a single forecast.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaelgfeng-creator/monte-carlo-equity-risk-simulator/blob/main/Monte_Carlo_Equity_Risk_Simulator.ipynb) · Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaelgfeng-creator/MonteCarloEquityRiskSimulator/blob/main/Monte%20Carlo%20Equity%20Risk%20Simulator.ipynb) · Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
 
 ## Why it matters
 A single price target hides the most important thing an investor needs to know: how wide the range of outcomes is and how bad the downside can get. This project quantifies that uncertainty.
@@ -30,7 +30,7 @@ A single price target hides the most important thing an investor needs to know: 
 **Key takeaway:** daily returns have much fatter tails than a normal distribution, and the expected-return estimate is extremely uncertain, so the model's downside numbers should be read as a range under assumptions, not a prediction.
 
 ## How to run
-1. Open `Monte_Carlo_Equity_Risk_Simulator.ipynb` in Google Colab (or Jupyter).
+1. Open `Monte Carlo Equity Risk Simulator.ipynb` in Google Colab (or Jupyter).
 2. Change `TICKER` in the configuration cell to any Yahoo Finance symbol.
 3. Run all cells (about 30 seconds).
 
