@@ -2,7 +2,7 @@
 
 A Python simulation engine that models **10,000 possible one-year price paths** for a stock and turns them into a probability distribution of outcomes, instead of relying on a single forecast.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaelgfeng-creator/MonteCarloEquityRiskSimulator/blob/main/Monte%20Carlo%20Equity%20Risk%20Simulator.ipynb) · Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaelfeng-mfeng/MonteCarloEquityRiskSimulator/blob/main/Monte%20Carlo%20Equity%20Risk%20Simulator.ipynb) · Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
 
 ## Why it matters
 A single price target hides the most important thing an investor needs to know: how wide the range of outcomes is and how bad the downside can get. This project quantifies that uncertainty.
