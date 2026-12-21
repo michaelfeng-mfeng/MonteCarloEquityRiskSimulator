@@ -2,7 +2,7 @@
 
 A Python simulation engine that models **10,000 possible one-year price paths** for a stock and turns them into a probability distribution of outcomes, instead of relying on a single forecast.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/michaelfeng-mfeng/MonteCarloEquityRiskSimulator/blob/main/Monte%20Carlo%20Equity%20Risk%20Simulator.ipynb) · Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
+Built with Python, NumPy, pandas, SciPy, Matplotlib, yfinance
 
 ## What it does
 1. Pulls adjusted daily prices from **Yahoo Finance** and the 3-month Treasury rate from **FRED**.
